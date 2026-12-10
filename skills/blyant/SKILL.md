@@ -11,7 +11,7 @@ Blyant er designspråket for skisser av noe nytt: nettsider, apper, dokumenter, 
 
 ## Før du tegner
 
-1. Les `~/github/blyant/README.md`. Den har prinsippene, fargene, typografien, strekene, 3D, malepenselen (`Blyant.Paint`), riggen for 2D-spill (`Blyant.Game2D`), grafene og flatene (nettside, dokument, blogg, presentasjon, spill, dashbord).
+1. Les `~/github/blyant/README.md`. Den har presentasjonsmalen, flatene (nettside, dokument, presentasjon, blogg, dashbord), prinsippene, fargene, typografien, strekene og grafene, og til slutt spill, 3D og maling (`Sketch3D`, `Sketch2D`, `Blyant.Paint`, `Blyant.Game2D`).
 2. Slå opp komponenten du trenger i `~/github/blyant/docs/komponenter/<Navn>.md`. API-et står i `~/github/blyant/src/blyant.d.ts`.
 3. Se hvordan det ser ut: <https://phareim.github.io/blyant/>. Kodeeksempler finner du i `~/github/blyant/examples/hex-skisse/`.
 

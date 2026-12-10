@@ -1,9 +1,11 @@
 {
   "name": "blyant",
   "version": "0.14.0",
-  "description": "Håndtegnet blyant-designsystem for spill, nettsider, dokumenter og presentasjoner: CSS-komponenter, håndtegnede streker, three.js-blyantshader, blyantshader for 2D-lerret, malepensel med oljemaling, rigg for 2D-spill, grafer og tegneserieruter.",
+  "description": "Håndtegnet blyant-designsystem for presentasjoner, nettsider, apper og dokumenter: PowerPoint-mal, CSS-komponenter, håndtegnede streker, grafer og tegneserieruter. For spill og 3D: three.js-blyantshader, blyantshader for 2D-lerret, malepensel med oljemaling og rigg for 2D-spill.",
   "keywords": [
     "design-system",
+    "powerpoint",
+    "presentation",
     "sketch",
     "hand-drawn",
     "pencil",
